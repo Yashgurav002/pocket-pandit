@@ -1,0 +1,87 @@
+{
+ "date": "2026-11-29",
+ "date_spoken": "Sunday 29 November",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "564762",
+   "comp": "La Liga",
+   "home": "Real Madrid",
+   "away": "Alavés",
+   "protected": true,
+   "drama": {
+    "score": 8,
+    "tags": [
+     "a red card"
+    ],
+    "verdict": "worth the full replay"
+   }
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "564766",
+   "comp": "La Liga",
+   "home": "Deportivo",
+   "away": "Barcelona",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 14,
+   "kickoff_utc": "2026-11-29T15:15:00Z",
+   "kickoff_local": "8:45 PM",
+   "kickoff_day": "Sunday"
+  },
+  {
+   "id": "560654",
+   "comp": "Premier League",
+   "home": "Arsenal",
+   "away": "Man City",
+   "comp_code": "PL",
+   "stage": "REGULAR_SEASON",
+   "matchday": 12,
+   "kickoff_utc": "2026-11-29T16:30:00Z",
+   "kickoff_local": "10:00 PM",
+   "kickoff_day": "Sunday",
+   "probs": {
+    "home": 0.59,
+    "draw": 0.22,
+    "away": 0.19
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": null
+  }
+ ],
+ "tables": [
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 28,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+   "description": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+   "description": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "description": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  }
+ ]
+}
