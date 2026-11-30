@@ -1,0 +1,81 @@
+{
+ "date": "2026-11-30",
+ "date_spoken": "Monday 30 November",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "564766",
+   "comp": "La Liga",
+   "home": "Deportivo",
+   "away": "Barcelona",
+   "protected": false,
+   "score": "1-5",
+   "winner": "Barcelona",
+   "drama": {
+    "score": 5,
+    "tags": [
+     "a late twist",
+     "end-to-end action",
+     "one-sided"
+    ],
+    "verdict": "extended highlights will do"
+   }
+  },
+  {
+   "id": "560654",
+   "comp": "Premier League",
+   "home": "Arsenal",
+   "away": "Man City",
+   "protected": false,
+   "score": "2-2",
+   "winner": "draw",
+   "drama": {
+    "score": 6,
+    "tags": [
+     "end-to-end action"
+    ],
+    "verdict": "extended highlights will do"
+   }
+  }
+ ],
+ "fixtures": [],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 39,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 29,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+   "description": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Arsenal not at their best - but do they have realistic title rivals?",
+   "description": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Arsenal and Man City play out controversy-filled draw",
+   "description": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  }
+ ]
+}
