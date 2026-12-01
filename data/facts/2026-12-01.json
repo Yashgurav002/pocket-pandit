@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-01",
+ "date_spoken": "Tuesday 1 December",
+ "timezone": "Asia/Kolkata",
+ "results": [],
+ "fixtures": [
+  {
+   "id": "564855",
+   "comp": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Real Madrid",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 23,
+   "kickoff_utc": "2026-12-02T18:00:00Z",
+   "kickoff_local": "11:30 PM",
+   "kickoff_day": "Wednesday",
+   "probs": {
+    "home": 0.18,
+    "draw": 0.23,
+    "away": 0.59
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  },
+  {
+   "id": "560667",
+   "comp": "Premier League",
+   "home": "Brentford",
+   "away": "Arsenal",
+   "comp_code": "PL",
+   "stage": "REGULAR_SEASON",
+   "matchday": 13,
+   "kickoff_utc": "2026-12-02T20:15:00Z",
+   "kickoff_local": "1:45 AM",
+   "kickoff_day": "Wednesday night",
+   "probs": {
+    "home": 0.25,
+    "draw": 0.25,
+    "away": 0.49
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  },
+  {
+   "id": "564857",
+   "comp": "La Liga",
+   "home": "Barcelona",
+   "away": "Atleti",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 23,
+   "kickoff_utc": "2026-12-02T20:30:00Z",
+   "kickoff_local": "2:00 AM",
+   "kickoff_day": "Wednesday night",
+   "probs": {
+    "home": 0.71,
+    "draw": 0.16,
+    "away": 0.13
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 39,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 29,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Arsenal 'owed a lot' by VAR - Arteta",
+   "description": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "'Entire world' needs to see answers from VAR - Maresca",
+   "description": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "'Bellingham would never lie' - Mourinho defends red card",
+   "description": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Real Madrid"
+  }
+ ]
+}
