@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-03",
+ "date_spoken": "Thursday 3 December",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "564855",
+   "comp": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Real Madrid",
+   "protected": true,
+   "drama": {
+    "score": 3,
+    "tags": [
+     "end-to-end action",
+     "one-sided"
+    ],
+    "verdict": "skip it, the highlights are plenty"
+   }
+  },
+  {
+   "id": "560667",
+   "comp": "Premier League",
+   "home": "Brentford",
+   "away": "Arsenal",
+   "protected": false,
+   "score": "1-1",
+   "winner": "draw",
+   "drama": {
+    "score": 10,
+    "tags": [
+     "a big swing in momentum",
+     "a late twist"
+    ],
+    "verdict": "worth the full replay"
+   }
+  },
+  {
+   "id": "564857",
+   "comp": "La Liga",
+   "home": "Barcelona",
+   "away": "Atleti",
+   "protected": false,
+   "score": "2-1",
+   "winner": "Barcelona",
+   "drama": {
+    "score": 3,
+    "tags": [
+     "end-to-end action",
+     "one-sided"
+    ],
+    "verdict": "skip it, the highlights are plenty"
+   }
+  }
+ ],
+ "fixtures": [],
+ "tables": [
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 30,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Arsenal drop points to Brentford after late Ouattara strike",
+   "description": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
+   "description": "Liverpool offer Alexis Mac Allister a new deal, AC Milan are ready to make a bid for Real Madrid's Endrick, plus more.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Real Madrid"
+  },
+  {
+   "title": "Entire world needs VAR explanation - Maresca",
+   "description": "Manchester City manager Enzo Maresca says the \"entire world\" needs an explanation about the descisions made during his side's 2-2 draw with Arsenal.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  }
+ ]
+}
