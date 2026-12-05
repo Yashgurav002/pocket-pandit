@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-05",
+ "date_spoken": "Saturday 5 December",
+ "timezone": "Asia/Kolkata",
+ "results": [],
+ "fixtures": [
+  {
+   "id": "564773",
+   "comp": "La Liga",
+   "home": "Barcelona",
+   "away": "Celta",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 15,
+   "kickoff_utc": "2026-12-05T20:00:00Z",
+   "kickoff_local": "1:30 AM",
+   "kickoff_day": "Saturday night",
+   "probs": {
+    "home": 0.85,
+    "draw": 0.09,
+    "away": 0.06
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 42,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 30,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "'No plans' to loan out teenager Dowman - Arteta",
+   "description": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
+   "description": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  },
+  {
+   "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
+   "description": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Real Madrid"
+  }
+ ]
+}
