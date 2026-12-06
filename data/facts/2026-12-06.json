@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-06",
+ "date_spoken": "Sunday 6 December",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "564773",
+   "comp": "La Liga",
+   "home": "Barcelona",
+   "away": "Celta",
+   "protected": false,
+   "score": "4-1",
+   "winner": "Barcelona",
+   "drama": {
+    "score": 3,
+    "tags": [
+     "end-to-end action",
+     "one-sided"
+    ],
+    "verdict": "skip it, the highlights are plenty"
+   }
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "564775",
+   "comp": "La Liga",
+   "home": "Athletic",
+   "away": "Real Madrid",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 15,
+   "kickoff_utc": "2026-12-06T15:15:00Z",
+   "kickoff_local": "8:45 PM",
+   "kickoff_day": "Sunday",
+   "probs": {
+    "home": 0.17,
+    "draw": 0.22,
+    "away": 0.61
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": null
+  },
+  {
+   "id": "560672",
+   "comp": "Premier League",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "comp_code": "PL",
+   "stage": "REGULAR_SEASON",
+   "matchday": 14,
+   "kickoff_utc": "2026-12-06T16:30:00Z",
+   "kickoff_local": "10:00 PM",
+   "kickoff_day": "Sunday",
+   "probs": {
+    "home": 0.16,
+    "draw": 0.22,
+    "away": 0.62
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": null
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 45,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 30,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+   "description": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
+   "description": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Arsenal had more than 20 players on shortlist to capitalise on title win",
+   "description": "Senior football correspondent Sami Mokbel goes inside Arsenal's bid to capitalise on their Premier League title and strengthen their squad this summer.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  }
+ ]
+}
