@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-07",
+ "date_spoken": "Monday 7 December",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "564775",
+   "comp": "La Liga",
+   "home": "Athletic",
+   "away": "Real Madrid",
+   "protected": true,
+   "drama": {
+    "score": 5,
+    "tags": [],
+    "verdict": "extended highlights will do"
+   }
+  },
+  {
+   "id": "560672",
+   "comp": "Premier League",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "protected": false,
+   "score": "1-1",
+   "winner": "draw",
+   "drama": {
+    "score": 5,
+    "tags": [],
+    "verdict": "extended highlights will do"
+   }
+  }
+ ],
+ "fixtures": [],
+ "tables": [
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 31,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+   "description": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+   "description": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+   "description": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  }
+ ]
+}
