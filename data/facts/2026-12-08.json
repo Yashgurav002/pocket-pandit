@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-08",
+ "date_spoken": "Tuesday 8 December",
+ "timezone": "Asia/Kolkata",
+ "results": [],
+ "fixtures": [
+  {
+   "id": "575415",
+   "comp": "Champions League",
+   "home": "Barcelona",
+   "away": "Man City",
+   "comp_code": "CL",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "kickoff_utc": "2026-12-08T20:00:00Z",
+   "kickoff_local": "1:30 AM",
+   "kickoff_day": "Tuesday night",
+   "probs": {
+    "home": 0.61,
+    "draw": 0.2,
+    "away": 0.19
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights",
+   "note": "cross-league estimate, less reliable"
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 45,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 31,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Arsenal midfielder Rice commits to new long-term contract",
+   "description": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+   "description": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  },
+  {
+   "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+   "description": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  }
+ ]
+}
