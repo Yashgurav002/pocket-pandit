@@ -8,6 +8,14 @@
   <itunes:image href="https://yashgurav002.github.io/pocket-pandit/cover.png"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+   <title>Wednesday 9 Dec: your teams in 2 minutes</title>
+   <description><![CDATA[<p>Your morning football briefing. Sources:</p><ul><li><a href="https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li><li><a href="https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&amp;at_campaign=rss">Barcelona: BBC Sport</a></li><li><a href="https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li></ul><p>Data: football-data.org, football-data.co.uk. Voice: Kokoro-82M. Script: Gemma. Predictions: TabPFN, for fun, not betting advice.</p>]]></description>
+   <enclosure url="https://yashgurav002.github.io/pocket-pandit/episodes/2026-12-09.mp3" type="audio/mpeg" length="403244"/>
+   <guid isPermaLink="false">2026-12-09.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 12:51:12 +0000</pubDate>
+   <itunes:duration>50</itunes:duration>
+  </item>
+  <item>
    <title>Tuesday 8 Dec: your teams in 2 minutes</title>
    <description><![CDATA[<p>Your morning football briefing. Sources:</p><ul><li><a href="https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&amp;at_campaign=rss">Barcelona: BBC Sport</a></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li></ul><p>Data: football-data.org, football-data.co.uk. Voice: Kokoro-82M. Script: Gemma. Predictions: TabPFN, for fun, not betting advice.</p>]]></description>
    <enclosure url="https://yashgurav002.github.io/pocket-pandit/episodes/2026-12-08.mp3" type="audio/mpeg" length="419372"/>
@@ -110,14 +118,6 @@
    <guid isPermaLink="false">2026-11-25.mp3</guid>
    <pubDate>Wed, 25 Nov 2026 09:56:20 +0000</pubDate>
    <itunes:duration>78</itunes:duration>
-  </item>
-  <item>
-   <title>Tuesday 24 Nov: your teams in 2 minutes</title>
-   <description><![CDATA[<p>Your morning football briefing. Sources:</p><ul><li><a href="https://www.bbc.co.uk/sport/football/articles/cklylr15gr2do?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cm8x0grpder5o?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li><li><a href="https://www.bbc.co.uk/sport/football/articles/cjx2rqpr7l9lo?at_medium=RSS&amp;at_campaign=rss">Arsenal: BBC Sport</a></li></ul><p>Data: football-data.org, football-data.co.uk. Voice: Kokoro-82M. Script: Gemma. Predictions: TabPFN, for fun, not betting advice.</p>]]></description>
-   <enclosure url="https://yashgurav002.github.io/pocket-pandit/episodes/2026-11-24.mp3" type="audio/mpeg" length="460844"/>
-   <guid isPermaLink="false">2026-11-24.mp3</guid>
-   <pubDate>Tue, 24 Nov 2026 11:03:23 +0000</pubDate>
-   <itunes:duration>58</itunes:duration>
   </item>
  </channel>
 </rss>

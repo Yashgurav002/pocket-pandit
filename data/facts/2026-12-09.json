@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-09",
+ "date_spoken": "Wednesday 9 December",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "575415",
+   "comp": "Champions League",
+   "home": "Barcelona",
+   "away": "Man City",
+   "protected": false,
+   "score": "2-1",
+   "winner": "Barcelona",
+   "drama": {
+    "score": 2,
+    "tags": [
+     "one-sided"
+    ],
+    "verdict": "skip it, the highlights are plenty"
+   }
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "575280",
+   "comp": "Champions League",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "comp_code": "CL",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "kickoff_utc": "2026-12-09T20:00:00Z",
+   "kickoff_local": "1:30 AM",
+   "kickoff_day": "Wednesday night",
+   "probs": {
+    "home": 0.52,
+    "draw": 0.23,
+    "away": 0.24
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights",
+   "note": "cross-league estimate, less reliable"
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 45,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+   "description": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+   "description": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  },
+  {
+   "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+   "description": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  }
+ ]
+}
