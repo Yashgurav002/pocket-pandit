@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-10",
+ "date_spoken": "Thursday 10 December",
+ "timezone": "Asia/Kolkata",
+ "results": [
+  {
+   "id": "575280",
+   "comp": "Champions League",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "protected": true,
+   "drama": {
+    "score": 6,
+    "tags": [],
+    "verdict": "extended highlights will do"
+   }
+  }
+ ],
+ "fixtures": [],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 45,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Barcelona strike late to beat Manchester City",
+   "description": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  },
+  {
+   "title": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+   "description": "<p>Raphinha was the difference for a shorthanded Barcelona against Manchester City, while Porto ended a 57-year wait with their win at Anfield</p><p>A chastening week for the Premier League with no victories and three defeats. Reminders aplenty that La Liga’s giants are where Europe’s wizards and true stars remain.</p> <a href=\"https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool\">Continue reading...</a>",
+   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+   "source": "Football | The Guardian",
+   "team": "Barcelona"
+  },
+  {
+   "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+   "description": "<ul><li><p>Villa move to renew deal after interest from other clubs</p></li><li><p>Emery is second-longest serving in Premier League</p></li></ul><p>Unai Emery has given Aston Villa a major boost by signing a new contract until 2031. Villa have made Emery’s future a priority since the summer and the co-owner Nassef Sawiris stepped up talks the day after their Champions League defeat in Barcelona at the start of last month.</p><p>Emery has been a transformative appointment since taking charge as head coach in November 2022 and led the club to their first major trophy since 1996 and first European title since 1982 <a href=\"https://www.theguardian.com/football/2026/may/20/freiburg-aston-villa-europa-league-final-match-report\">in last season’s Europa League</a>. His body of work triggered interest from Manchester United this season and Villa moved quickly to renew his deal. Sawiris was in attendance for Villa’s Champions League <a href=\"https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report\">draw with the holders Paris Saint-Germain</a> on Tuesday.</p> <a href=\"https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031\">Continue reading...</a>",
+   "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+   "source": "Football | The Guardian",
+   "team": "Barcelona"
+  }
+ ]
+}
