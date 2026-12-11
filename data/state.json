@@ -1,9 +1,18 @@
 {
  "positions": {
   "PD:Barcelona": 1,
-  "PD:Real Madrid": 2
+  "PD:Real Madrid": 2,
+  "PL:Arsenal": 1
  },
  "episodes": [
+  {
+   "title": "Friday 11 Dec: your teams in 2 minutes",
+   "file": "2026-12-11.mp3",
+   "bytes": 432236,
+   "seconds": 54,
+   "pub": "Fri, 11 Dec 2026 16:32:18 +0000",
+   "notes": "<p>Your morning football briefing. Sources:</p><ul><li><a href=\"https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&amp;at_campaign=rss\">Arsenal: BBC Sport</a></li><li><a href=\"https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&amp;at_campaign=rss\">Arsenal: BBC Sport</a></li><li><a href=\"https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&amp;at_campaign=rss\">Real Madrid: BBC Sport</a></li></ul><p>Data: football-data.org, football-data.co.uk. Voice: Kokoro-82M. Script: Gemma. Predictions: TabPFN, for fun, not betting advice.</p>"
+  },
   {
    "title": "Thursday 10 Dec: your teams in 2 minutes",
    "file": "2026-12-10.mp3",
@@ -107,14 +116,6 @@
    "seconds": 41,
    "pub": "Fri, 27 Nov 2026 09:45:24 +0000",
    "notes": "<p>Your morning football briefing. Sources:</p><ul><li><a href=\"https://www.bbc.co.uk/sport/football/videos/cm8e0pdw70d8o?at_medium=RSS&amp;at_campaign=rss\">Arsenal: BBC Sport</a></li><li><a href=\"https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o?at_medium=RSS&amp;at_campaign=rss\">Real Madrid: BBC Sport</a></li><li><a href=\"https://www.bbc.co.uk/sport/football/articles/c6p9dym309nxo?at_medium=RSS&amp;at_campaign=rss\">Real Madrid: BBC Sport</a></li></ul><p>Data: football-data.org, football-data.co.uk. Voice: Kokoro-82M. Script: Gemma. Predictions: Elo baseline, for fun, not betting advice.</p>"
-  },
-  {
-   "title": "Thursday 26 Nov: your teams in 2 minutes",
-   "file": "2026-11-26.mp3",
-   "bytes": 371180,
-   "seconds": 46,
-   "pub": "Thu, 26 Nov 2026 09:35:47 +0000",
-   "notes": "<p>Your morning football briefing. Sources:</p><ul><li><a href=\"https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o?at_medium=RSS&amp;at_campaign=rss\">Real Madrid: BBC Sport</a></li><li><a href=\"https://www.bbc.co.uk/sport/football/videos/c6z74ljxjv2xo?at_medium=RSS&amp;at_campaign=rss\">Barcelona: BBC Sport</a></li><li><a href=\"https://www.bbc.co.uk/sport/football/videos/cmedqg06d8vwo?at_medium=RSS&amp;at_campaign=rss\">Arsenal: BBC Sport</a></li></ul><p>Data: football-data.org, football-data.co.uk. Voice: Kokoro-82M. Script: Gemma. Predictions: Elo baseline, for fun, not betting advice.</p>"
   }
  ],
  "runs": [
@@ -886,6 +887,27 @@
    "source": "template",
    "seconds": 44,
    "pipeline_seconds": 167
+  },
+  {
+   "date": "2026-12-11",
+   "attempts": 2,
+   "grounding_failures": [
+    [
+     "3",
+     "90",
+     "7",
+     "70",
+     "6"
+    ],
+    [
+     "5",
+     "7"
+    ]
+   ],
+   "guard_hits": 0,
+   "source": "template",
+   "seconds": 54,
+   "pipeline_seconds": 332
   }
  ]
 }

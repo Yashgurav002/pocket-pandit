@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-11",
+ "date_spoken": "Friday 11 December",
+ "timezone": "Asia/Kolkata",
+ "results": [],
+ "fixtures": [
+  {
+   "id": "564779",
+   "comp": "La Liga",
+   "home": "Málaga",
+   "away": "Barcelona",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 16,
+   "kickoff_utc": "2026-12-12T17:30:00Z",
+   "kickoff_local": "11:00 PM",
+   "kickoff_day": "Saturday",
+   "probs": {
+    "home": 0.04,
+    "draw": 0.1,
+    "away": 0.86
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 45,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 31,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+   "description": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+   "description": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gameweek 15.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+   "description": "Jose Mourinho's tactics pay off as Real Madrid beat Arsenal in the Champions League.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Real Madrid"
+  }
+ ]
+}
