@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-12",
+ "date_spoken": "Saturday 12 December",
+ "timezone": "Asia/Kolkata",
+ "results": [],
+ "fixtures": [
+  {
+   "id": "564779",
+   "comp": "La Liga",
+   "home": "Málaga",
+   "away": "Barcelona",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 16,
+   "kickoff_utc": "2026-12-12T17:30:00Z",
+   "kickoff_local": "11:00 PM",
+   "kickoff_day": "Saturday",
+   "probs": {
+    "home": 0.04,
+    "draw": 0.1,
+    "away": 0.86
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  },
+  {
+   "id": "560688",
+   "comp": "Premier League",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "comp_code": "PL",
+   "stage": "REGULAR_SEASON",
+   "matchday": 15,
+   "kickoff_utc": "2026-12-13T14:00:00Z",
+   "kickoff_local": "7:30 PM",
+   "kickoff_day": "Sunday",
+   "probs": {
+    "home": 0.71,
+    "draw": 0.16,
+    "away": 0.12
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": null
+  },
+  {
+   "id": "564780",
+   "comp": "La Liga",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "comp_code": "PD",
+   "stage": "REGULAR_SEASON",
+   "matchday": 16,
+   "kickoff_utc": "2026-12-13T20:00:00Z",
+   "kickoff_local": "1:30 AM",
+   "kickoff_day": "Sunday night",
+   "probs": {
+    "home": 0.82,
+    "draw": 0.11,
+    "away": 0.07
+   },
+   "model": "tabpfn",
+   "upset_alert": false,
+   "stay_up": "sleep and catch the highlights"
+  }
+ ],
+ "tables": [
+  {
+   "comp": "La Liga",
+   "team": "Barcelona",
+   "position": 1,
+   "points": 45,
+   "change": 0
+  },
+  {
+   "comp": "Premier League",
+   "team": "Arsenal",
+   "position": 1,
+   "points": 31,
+   "change": 0
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+   "description": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  },
+  {
+   "title": "Arsenal hit four in win over Everton",
+   "description": "Taylor Hinds scored a stunning individual goal before Alessia Russo hit a double as Arsenal began life after Renee Slegers with an impressive Women's Super League victory at Everton.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Arsenal"
+  },
+  {
+   "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+   "description": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "team": "Barcelona"
+  }
+ ]
+}
